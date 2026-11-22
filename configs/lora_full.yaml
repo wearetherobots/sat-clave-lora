@@ -1,0 +1,35 @@
+# FULL RUN — dataset scope "services" (3,756 claves). Ajusta `iters` con data/dataset/stats.json:
+#   iters ≈ (train / batch_size) × épocas   →  1–2 épocas es el rango razonable para este tamaño
+# mlx_lm.lora --config configs/lora_full.yaml
+
+model: "Qwen/Qwen3-8B"
+train: true
+fine_tune_type: lora
+optimizer: adamw
+data: "data/dataset"
+seed: 3407
+
+num_layers: 24
+batch_size: 8                  # 128 GB: batch 8 sin pensarlo; si ves presión de memoria, 4 + grad_accumulation_steps: 2
+grad_accumulation_steps: 1
+iters: 4000                    # ≈ 1 época de ~30k ejemplos a batch 8 — RECALCULA con stats.json
+val_batches: 50
+steps_per_report: 20
+steps_per_eval: 200
+save_every: 100                # un checkpoint cada 100 iters; si algo muere, `./train.sh resume`
+adapter_path: "adapters/full"
+max_seq_length: 512
+grad_checkpoint: false
+mask_prompt: true
+
+# warmup + coseno: arguments = [lr_inicial, pasos_de_decaimiento, lr_final]
+lr_schedule:
+  name: cosine_decay
+  warmup: 100
+  warmup_init: 1.0e-7
+  arguments: [1.0e-4, 4000, 1.0e-6]
+
+lora_parameters:
+  rank: 16
+  dropout: 0.05
+  scale: 20.0

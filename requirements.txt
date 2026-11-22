@@ -1,0 +1,7 @@
+mlx-lm>=0.28
+sentence-transformers>=3.0
+torch>=2.3
+openai>=1.40
+numpy
+tqdm
+pyyaml

@@ -1,0 +1,28 @@
+# SMOKE RUN — objetivo: terminar un adaptador (por primera vez) y medir it/s.
+# Dataset: scope services-classes (515 claves, ~4k ejemplos). ~15–30 min en M5 Max.
+# mlx_lm.lora --config configs/lora_smoke.yaml
+
+model: "Qwen/Qwen3-8B"        # bf16 directo de HF (~16 GB en memoria); 128 GB sobran
+train: true
+fine_tune_type: lora
+optimizer: adamw
+data: "data/dataset_smoke"     # train.jsonl / valid.jsonl / test.jsonl (incluido en el kit, listo)
+seed: 3407
+
+num_layers: 24                 # de 36; LoRA en todas las Linear de las últimas 24 capas
+batch_size: 4
+iters: 300                     # smoke: suficiente para ver la loss bajar y guardar 6 checkpoints
+val_batches: 25
+learning_rate: 1.0e-4
+steps_per_report: 10
+steps_per_eval: 100
+save_every: 50                 # regla de la iteración 900: checkpoint frecuente, siempre
+adapter_path: "adapters/smoke"
+max_seq_length: 512            # los ejemplos miden ~120–180 tokens
+grad_checkpoint: false
+mask_prompt: true              # loss solo sobre la respuesta "CLAVE | DESCRIPCIÓN"
+
+lora_parameters:
+  rank: 16
+  dropout: 0.05
+  scale: 20.0

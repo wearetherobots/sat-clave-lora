@@ -1,0 +1,12 @@
+| run | mode | n | exact | class(6) | family(4) | segment(2) | top-5 | invalid % | notes |
+|---|---|---|---|---|---|---|---|---|---|
+| base-zeroshot | model | 515 | **0.0** | 0.0 | 0.39 | 0.58 | — | 1.94 | Qwen/Qwen3-8B / no adapter; 1.7 ex/s |
+| smoke | model | 515 | **13.98** | 13.98 | 51.46 | 80.97 | — | 0.0 | Qwen/Qwen3-8B / adapters/smoke; 1.8 ex/s |
+| e5-base | retrieval | 515 | **91.84** | 91.84 | 93.79 | 95.15 | 97.28 | 0.0 | intfloat/multilingual-e5-base, index = texto + similares |
+| smoke3 | model | 515 | **81.36** | 81.36 | 89.51 | 92.82 | — | 0.0 | Qwen/Qwen3-8B / adapters/smoke3; 3.4 ex/s |
+| e5-base | retrieval | 515 | **91.84** | 91.84 | 93.79 | 95.15 | 97.28 | 0.0 | intfloat/multilingual-e5-base, index = texto + similares |
+| smoke3-real | model | 515 | **40.0** | 40.0 | 58.64 | 71.84 | — | 0.0 | Qwen/Qwen3-8B / adapters/smoke3; 1.6 ex/s |
+| e5-real | retrieval | 515 | **52.43** | 52.43 | 59.81 | 69.13 | 75.34 | 0.0 | intfloat/multilingual-e5-base, index = texto + similares |
+| e5-real3 | retrieval | 515 | **54.37** | 54.37 | 63.5 | 70.87 | 76.7 | 0.0 | intfloat/multilingual-e5-base, index = texto + similares |
+| smoke3-real3 | model | 515 | **39.61** | 39.61 | 58.64 | 72.04 | — | 0.0 | Qwen/Qwen3-8B / adapters/smoke3; 2.3 ex/s |
+| smokev3-real3 | model | 515 | **58.45** | 58.45 | 74.17 | 81.94 | — | 0.0 | Qwen/Qwen3-8B / adapters/smoke_v3; 2.8 ex/s |

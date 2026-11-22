@@ -1,0 +1,2807 @@
+[
+{
+"id": "70101500",
+"texto": "Explotaciones pesqueras",
+"similares": [
+"Servicio de explotaciones pesqueras"
+]
+},
+{
+"id": "70101600",
+"texto": "Vigilancia pesquera",
+"similares": [
+"Servicio de vigilancia pesquera"
+]
+},
+{
+"id": "70101700",
+"texto": "Industria y tecnología pesquera",
+"similares": [
+"Servicios industriales y tecnológicos de pesca"
+]
+},
+{
+"id": "70101800",
+"texto": "Recursos pesqueros",
+"similares": [
+"Servicios de recursos pesqueros"
+]
+},
+{
+"id": "70101900",
+"texto": "Acuicultura",
+"similares": [
+"Servicios de acuicultura"
+]
+},
+{
+"id": "70111500",
+"texto": "Plantas y árboles ornamentales",
+"similares": [
+"Servicios para plantas y árboles ornamentales"
+]
+},
+{
+"id": "70111600",
+"texto": "Plantas de flor",
+"similares": [
+"Servicios para plantas de flor"
+]
+},
+{
+"id": "70111700",
+"texto": "Parques, jardines y huertos",
+"similares": [
+"Servicios para parques",
+"jardines y huertos"
+]
+},
+{
+"id": "70121500",
+"texto": "Industria lechera",
+"similares": [
+"Servicios para la industria lechera"
+]
+},
+{
+"id": "70121600",
+"texto": "Industria ganadera",
+"similares": [
+"Servicios para la industria ganadera"
+]
+},
+{
+"id": "70121700",
+"texto": "Gestión ganadera",
+"similares": [
+"Servicios de gestión ganadera"
+]
+},
+{
+"id": "70121800",
+"texto": "Industria de animales domésticos",
+"similares": [
+"Servicios para la industria de animales domésticos"
+]
+},
+{
+"id": "70121900",
+"texto": "Servicios de pastos y dehesas",
+"similares": [
+"Servicios de pastoreo y manejo de su extensión"
+]
+},
+{
+"id": "70122000",
+"texto": "Salud animal",
+"similares": [
+"Servicios veterinarios"
+]
+},
+{
+"id": "70131500",
+"texto": "Protección del terreno y del suelo",
+"similares": [
+"Servicios de protección del terreno y suelo"
+]
+},
+{
+"id": "70131600",
+"texto": "Preparación del terreno y del suelo",
+"similares": [
+"Servicios de preparación del terreno y suelo"
+]
+},
+{
+"id": "70131700",
+"texto": "Gestión del terreno y del suelo",
+"similares": [
+"Servicios de gestión para terrenos y suelos"
+]
+},
+{
+"id": "70141500",
+"texto": "Producción de cultivos",
+"similares": [
+"Servicios de producción de cultivos"
+]
+},
+{
+"id": "70141600",
+"texto": "Protección de cultivos",
+"similares": [
+"Servicios de protección de cultivos"
+]
+},
+{
+"id": "70141700",
+"texto": "Gestión de cultivos",
+"similares": [
+"Servicios de gestión de cultivos"
+]
+},
+{
+"id": "70141800",
+"texto": "Plantación y cultivo de cultivos",
+"similares": [
+"Servicios de plantación y cultivos"
+]
+},
+{
+"id": "70141900",
+"texto": "Cosecha de cultivos",
+"similares": [
+"Servicios de cosecha de cultivos"
+]
+},
+{
+"id": "70142000",
+"texto": "Elaboración de cultivos posterior a la cosecha",
+"similares": [
+"Servicios de tratamientos posteriores a la cosecha de cultivos"
+]
+},
+{
+"id": "70151500",
+"texto": "Gestión de cultivos forestales",
+"similares": [
+"Servicios de gestión de cultivos forestales"
+]
+},
+{
+"id": "70151600",
+"texto": "Industria forestal",
+"similares": [
+"Servicios para la industria forestal"
+]
+},
+{
+"id": "70151700",
+"texto": "Cosecha forestal",
+"similares": [
+"Servicios para la cosecha forestal"
+]
+},
+{
+"id": "70151800",
+"texto": "Servicios de conservación forestal",
+"similares": []
+},
+{
+"id": "70151900",
+"texto": "Recursos forestales",
+"similares": [
+"Servicios para recursos forestales"
+]
+},
+{
+"id": "70161500",
+"texto": "Fauna",
+"similares": [
+"Servicios de protección para la fauna"
+]
+},
+{
+"id": "70161600",
+"texto": "Flora",
+"similares": [
+"Servicios de protección para la flora"
+]
+},
+{
+"id": "70161700",
+"texto": "Ecosistemas",
+"similares": [
+"Servicios para ecosistemas"
+]
+},
+{
+"id": "70171500",
+"texto": "Desarrollo",
+"similares": [
+"Servicios de desarrollo"
+]
+},
+{
+"id": "70171600",
+"texto": "Vigilancia",
+"similares": [
+"Servicios de vigilancia"
+]
+},
+{
+"id": "70171700",
+"texto": "Riego",
+"similares": [
+"Servicios para riegos"
+]
+},
+{
+"id": "70171800",
+"texto": "Servicios de drenaje",
+"similares": []
+},
+{
+"id": "71101500",
+"texto": "Prospección minera",
+"similares": [
+"Servicios de descubrimientos de yacimientos mineros"
+]
+},
+{
+"id": "71101600",
+"texto": "Servicios mineros de perforación y voladura",
+"similares": []
+},
+{
+"id": "71101700",
+"texto": "Extracción",
+"similares": [
+"Servicios de extracción"
+]
+},
+{
+"id": "71112000",
+"texto": "Servicios de registrar hoyo encerrado de pozos",
+"similares": [
+"Servicios de registro de pozos"
+]
+},
+{
+"id": "71112100",
+"texto": "Servicios de registrar pozo de perforación abierta",
+"similares": [
+"Servicios de registro abierto de pozos"
+]
+},
+{
+"id": "71112200",
+"texto": "Otros servicios de registración",
+"similares": [
+"Otros servicios para el registro de pozos"
+]
+},
+{
+"id": "71112300",
+"texto": "Servicios sísmicos",
+"similares": []
+},
+{
+"id": "71121000",
+"texto": "Servicios de bombear cemento",
+"similares": [
+"Servicios de bombeo de cemento"
+]
+},
+{
+"id": "71121100",
+"texto": "Servicios de tubería adujada",
+"similares": []
+},
+{
+"id": "71121200",
+"texto": "Servicios de extracción de muestras",
+"similares": []
+},
+{
+"id": "71121300",
+"texto": "Servicios de herramientas barrenos hacia abajo",
+"similares": []
+},
+{
+"id": "71121400",
+"texto": "Servicios de broca de barrena del campo petrolífero",
+"similares": []
+},
+{
+"id": "71121500",
+"texto": "Servicios de medida de perforación",
+"similares": []
+},
+{
+"id": "71121600",
+"texto": "Servicios de perforación del pozo petrolero",
+"similares": []
+},
+{
+"id": "71121700",
+"texto": "Servicios de pesca en el campo petrolífero",
+"similares": []
+},
+{
+"id": "71121800",
+"texto": "Servicios de elevación por presión de gas",
+"similares": []
+},
+{
+"id": "71121900",
+"texto": "Servicios de fluido barreno hacia abajo",
+"similares": []
+},
+{
+"id": "71122000",
+"texto": "Servicios de perforación de pozo",
+"similares": []
+},
+{
+"id": "71122100",
+"texto": "Servicios de control de arena del campo petrolero",
+"similares": []
+},
+{
+"id": "71122200",
+"texto": "Servicios de película oleosa",
+"similares": []
+},
+{
+"id": "71122300",
+"texto": "Servicios de pozo submarino",
+"similares": []
+},
+{
+"id": "71122400",
+"texto": "Servicios de pruebas del pozo submarino",
+"similares": []
+},
+{
+"id": "71122500",
+"texto": "Servicios de control de gas o agua",
+"similares": []
+},
+{
+"id": "71122600",
+"texto": "Servicios de terminación del pozo",
+"similares": []
+},
+{
+"id": "71122700",
+"texto": "Servicios de mantenimiento del pozo",
+"similares": []
+},
+{
+"id": "71122800",
+"texto": "Servicios de monitor del pozo petrolero",
+"similares": []
+},
+{
+"id": "71122900",
+"texto": "Aparejos del campo petrolífero",
+"similares": []
+},
+{
+"id": "71123000",
+"texto": "Servicios integrados",
+"similares": []
+},
+{
+"id": "71131000",
+"texto": "Servicios de fracturar del pozo",
+"similares": []
+},
+{
+"id": "71131100",
+"texto": "Servicios de estimulación de la matriz",
+"similares": []
+},
+{
+"id": "71131200",
+"texto": "Servicios de nitrógeno del campo petrolífero",
+"similares": []
+},
+{
+"id": "71131300",
+"texto": "Otros servicios de bombeo del campo petrolífero",
+"similares": []
+},
+{
+"id": "71131400",
+"texto": "Servicios de producción del pozo",
+"similares": []
+},
+{
+"id": "71141000",
+"texto": "Servicios de emergencia de control del pozo",
+"similares": []
+},
+{
+"id": "71141100",
+"texto": "Servicios de tapar y abandono del pozo",
+"similares": []
+},
+{
+"id": "71141200",
+"texto": "Servicios de restaurar el sitio del pozo",
+"similares": []
+},
+{
+"id": "71151000",
+"texto": "Servicios de comunicación de datos del campo petrolífero",
+"similares": []
+},
+{
+"id": "71151100",
+"texto": "Servicios de gerencia de datos del campo petrolífero",
+"similares": []
+},
+{
+"id": "71151200",
+"texto": "Servicios de modelo económico y de riesgo del campo petrolífero",
+"similares": []
+},
+{
+"id": "71151300",
+"texto": "Servicios de interpretación del campo petrolífero",
+"similares": []
+},
+{
+"id": "71151400",
+"texto": "Servicios de ingeniería del pozo",
+"similares": []
+},
+{
+"id": "71161000",
+"texto": "Servicios de modelar del campo petrolífero",
+"similares": []
+},
+{
+"id": "71161100",
+"texto": "Gerencia de la ingeniería de producción del campo petrolífero",
+"similares": []
+},
+{
+"id": "71161200",
+"texto": "Gerencia de las operaciones de producción del campo petrolífero",
+"similares": []
+},
+{
+"id": "71161300",
+"texto": "Servicios de manejo de proyectos del campo",
+"similares": []
+},
+{
+"id": "71161400",
+"texto": "Servicios de manejo de proyectos del campo petrolero",
+"similares": []
+},
+{
+"id": "71161500",
+"texto": "Servicios de operación del lugar de la perforación",
+"similares": []
+},
+{
+"id": "71161600",
+"texto": "Otros servicios de soporte para campos petroleros",
+"similares": []
+},
+{
+"id": "72101500",
+"texto": "Servicios de apoyo para la construcción",
+"similares": []
+},
+{
+"id": "72102100",
+"texto": "Control de plagas",
+"similares": []
+},
+{
+"id": "72102900",
+"texto": "Servicios de mantenimiento y reparación de instalaciones",
+"similares": []
+},
+{
+"id": "72103100",
+"texto": "Instalación y reparación de servicios de bandas transportadoras",
+"similares": []
+},
+{
+"id": "72103300",
+"texto": "Servicios de mantenimiento y reparación de infraestructura",
+"similares": []
+},
+{
+"id": "72111000",
+"texto": "Servicios de construcción de unidades unifamiliares",
+"similares": []
+},
+{
+"id": "72111100",
+"texto": "Servicios de construcción de unidades multifamiliares",
+"similares": []
+},
+{
+"id": "72121000",
+"texto": "Servicios de construcción de edificios industriales y bodegas nuevas",
+"similares": []
+},
+{
+"id": "72121100",
+"texto": "Servicios de construcción de edificios comerciales y de oficina",
+"similares": []
+},
+{
+"id": "72121200",
+"texto": "Servicios de construcción de edificios agrícolas",
+"similares": []
+},
+{
+"id": "72121300",
+"texto": "Servicios de construcción de talleres automotrices y estaciones de servicio",
+"similares": []
+},
+{
+"id": "72121400",
+"texto": "Servicios de construcción de edificios públicos especializados",
+"similares": []
+},
+{
+"id": "72121500",
+"texto": "Servicios de construcción de plantas industriales",
+"similares": []
+},
+{
+"id": "72141000",
+"texto": "Servicios de construcción de autopistas y carreteras",
+"similares": []
+},
+{
+"id": "72141100",
+"texto": "Servicios de pavimentación y superficies de edificios de infraestructura",
+"similares": []
+},
+{
+"id": "72141200",
+"texto": "Servicios de construcción marina",
+"similares": [
+"Servicios de construcciones marítimas"
+]
+},
+{
+"id": "72141300",
+"texto": "Servicio de construcción de facilidades atléticas y recreativas",
+"similares": [
+"Servicio de construcción de instalaciones atléticas y recreativas"
+]
+},
+{
+"id": "72141400",
+"texto": "Servicios de construcción y reparación de facilidades de detención",
+"similares": [
+"Servicios de construcción y reparación de instalaciones penitenciarias"
+]
+},
+{
+"id": "72141500",
+"texto": "Servicios de preparación de tierras",
+"similares": []
+},
+{
+"id": "72141600",
+"texto": "Servicios de construcción de sistemas de tránsito masivo",
+"similares": []
+},
+{
+"id": "72141700",
+"texto": "Servicios de alquiler o arrendamiento de equipo y maquinaria de construcción",
+"similares": []
+},
+{
+"id": "72151000",
+"texto": "Servicios de construcción y mantenimiento de calderas y hornos",
+"similares": []
+},
+{
+"id": "72151100",
+"texto": "Servicios de construcción de plomería",
+"similares": []
+},
+{
+"id": "72151200",
+"texto": "Servicios de construcción y mantenimiento de HVAC calefacción y enfriamiento y aire acondicionado",
+"similares": []
+},
+{
+"id": "72151300",
+"texto": "Servicios de pintura e instalación de papel de colgadura",
+"similares": [
+"Servicios de pintura e instalación de papel de tapiz"
+]
+},
+{
+"id": "72151400",
+"texto": "Servicios de construcción de recubrimientos de muros",
+"similares": []
+},
+{
+"id": "72151500",
+"texto": "Servicios de sistemas eléctricos",
+"similares": [
+"Servicios de instalaciones eléctricas"
+]
+},
+{
+"id": "72151600",
+"texto": "Servicios de sistemas especializados de comunicación",
+"similares": []
+},
+{
+"id": "72151700",
+"texto": "Servicios de instalación de sistemas de seguridad física e industrial",
+"similares": []
+},
+{
+"id": "72151800",
+"texto": "Servicios de mantenimiento y reparación de instalación de máquinas",
+"similares": []
+},
+{
+"id": "72151900",
+"texto": "Servicios de albañilería y mampostería",
+"similares": []
+},
+{
+"id": "72152000",
+"texto": "Servicios de pañetado y drywall",
+"similares": []
+},
+{
+"id": "72152100",
+"texto": "Servicios acústicos y de aislamiento",
+"similares": []
+},
+{
+"id": "72152200",
+"texto": "Servicios de baldosas Terrazo y mármol y mosaicos",
+"similares": []
+},
+{
+"id": "72152300",
+"texto": "Servicios de carpintería",
+"similares": []
+},
+{
+"id": "72152400",
+"texto": "Servicios de montaje e instalación de ventanas y puertas",
+"similares": []
+},
+{
+"id": "72152500",
+"texto": "Servicios de instalación de pisos",
+"similares": []
+},
+{
+"id": "72152600",
+"texto": "Servicios de techado y paredes externas y láminas de metal",
+"similares": []
+},
+{
+"id": "72152700",
+"texto": "Servicios de instalación y reparación de concreto",
+"similares": []
+},
+{
+"id": "72152800",
+"texto": "Servicios de perforación de pozos de agua",
+"similares": []
+},
+{
+"id": "72152900",
+"texto": "Servicios de montaje de acero estructural",
+"similares": []
+},
+{
+"id": "72153000",
+"texto": "Servicios de vidrios y ventanería",
+"similares": []
+},
+{
+"id": "72153100",
+"texto": "Servicios de construcción de facilidades atléticas y recreativas",
+"similares": []
+},
+{
+"id": "72153200",
+"texto": "Servicios de recubrimiento, impermeabilización protección contra clima y fuego",
+"similares": []
+},
+{
+"id": "72153300",
+"texto": "Servicios de mantenimiento e instalación de equipo de estación de servicio",
+"similares": []
+},
+{
+"id": "72153400",
+"texto": "Servicios de aparejamiento y andamiaje",
+"similares": []
+},
+{
+"id": "72153500",
+"texto": "Servicios de limpieza estructural externa",
+"similares": []
+},
+{
+"id": "72153600",
+"texto": "Servicios de terminado interior, dotación y remodelación",
+"similares": []
+},
+{
+"id": "72153700",
+"texto": "Servicios de instalación, mantenimiento y reparación de equipos y construcción de parqueaderos",
+"similares": [
+"Servicios de instalación",
+"mantenimiento y reparación de equipos y construcción de estacionamientos"
+]
+},
+{
+"id": "72153900",
+"texto": "Servicio de preparación de obras de construcción",
+"similares": []
+},
+{
+"id": "72154000",
+"texto": "Servicios de edificios especializados y comercios",
+"similares": []
+},
+{
+"id": "72154100",
+"texto": "Servicios de mantenimiento y reparación de equipo de sistemas de distribución y acondicionamiento",
+"similares": []
+},
+{
+"id": "72154200",
+"texto": "Servicios de mantenimiento y reparación de instalación de instrumentación",
+"similares": []
+},
+{
+"id": "72154300",
+"texto": "Servicios de mantenimiento y reparación de equipo motivo y generación de energía eléctrica",
+"similares": []
+},
+{
+"id": "72154400",
+"texto": "Servicios de mantenimiento y fabricación de accesorios para tuberías",
+"similares": []
+},
+{
+"id": "72154500",
+"texto": "Servicios de mantenimiento e instalación de equipo pesado",
+"similares": []
+},
+{
+"id": "73101500",
+"texto": "Producción petroquímica y de plástico",
+"similares": []
+},
+{
+"id": "73101600",
+"texto": "Producción de químicos y fertilizantes",
+"similares": []
+},
+{
+"id": "73101700",
+"texto": "Producción farmacéutica",
+"similares": []
+},
+{
+"id": "73101800",
+"texto": "Producción bioquímica y de biotecnología",
+"similares": []
+},
+{
+"id": "73101900",
+"texto": "Producción de caucho",
+"similares": []
+},
+{
+"id": "73111500",
+"texto": "Procesamiento de madera",
+"similares": []
+},
+{
+"id": "73111600",
+"texto": "Procesamiento de pulpa y papel",
+"similares": []
+},
+{
+"id": "73121500",
+"texto": "Procesos de fundición y refinación y formado de metales",
+"similares": []
+},
+{
+"id": "73121600",
+"texto": "Terminación de metales",
+"similares": []
+},
+{
+"id": "73121800",
+"texto": "Servicios de industria de productos de minerales no metálicos",
+"similares": []
+},
+{
+"id": "73131500",
+"texto": "Procesamiento de bebidas",
+"similares": []
+},
+{
+"id": "73131600",
+"texto": "Procesamiento de carnes y aves y peces y mariscos",
+"similares": []
+},
+{
+"id": "73131700",
+"texto": "Procesamiento de frutas y vegetales",
+"similares": []
+},
+{
+"id": "73131800",
+"texto": "Procesamiento de lácteos y huevos",
+"similares": []
+},
+{
+"id": "73131900",
+"texto": "Procesamiento de granos y azúcar y aceites y grasas",
+"similares": []
+},
+{
+"id": "73141500",
+"texto": "Producción de fibra",
+"similares": []
+},
+{
+"id": "73141600",
+"texto": "Procesamiento de hebras e hilos",
+"similares": []
+},
+{
+"id": "73141700",
+"texto": "Producción de telas y cuero",
+"similares": []
+},
+{
+"id": "73151500",
+"texto": "Servicios de ensamble",
+"similares": [
+"Servicios de maquila"
+]
+},
+{
+"id": "73151600",
+"texto": "Servicios de empaque",
+"similares": []
+},
+{
+"id": "73151700",
+"texto": "Tratamiento de materiales",
+"similares": []
+},
+{
+"id": "73151800",
+"texto": "Servicios de conversión",
+"similares": []
+},
+{
+"id": "73151900",
+"texto": "Servicios a la industria de impresión",
+"similares": []
+},
+{
+"id": "73152000",
+"texto": "Servicios de llenado",
+"similares": []
+},
+{
+"id": "73152100",
+"texto": "Servicios de mantenimiento y reparación de equipo de manufactura",
+"similares": []
+},
+{
+"id": "73161500",
+"texto": "Manufactura de maquinaria",
+"similares": [
+"Maquila de maquinaria"
+]
+},
+{
+"id": "73161600",
+"texto": "Manufactura de equipo de transporte",
+"similares": [
+"Maquila de equipo de transporte"
+]
+},
+{
+"id": "73171500",
+"texto": "Manufactura de bienes eléctricos",
+"similares": [
+"Maquila de bienes eléctricos"
+]
+},
+{
+"id": "73171600",
+"texto": "Manufactura de instrumentos de precisión",
+"similares": [
+"Maquila de instrumentos de precisión"
+]
+},
+{
+"id": "73181000",
+"texto": "Servicios de maquinado",
+"similares": []
+},
+{
+"id": "73181100",
+"texto": "Servicios de revestimiento",
+"similares": []
+},
+{
+"id": "73181200",
+"texto": "Servicios de formado",
+"similares": []
+},
+{
+"id": "73181300",
+"texto": "Servicios de tratamiento de calor",
+"similares": []
+},
+{
+"id": "73181900",
+"texto": "Servicios de soldadura",
+"similares": []
+},
+{
+"id": "76101500",
+"texto": "Desinfección",
+"similares": []
+},
+{
+"id": "76101600",
+"texto": "Descontaminación de materiales peligrosos",
+"similares": []
+},
+{
+"id": "76111500",
+"texto": "Servicios de limpieza y mantenimiento de edificios generales y de oficinas",
+"similares": []
+},
+{
+"id": "76111600",
+"texto": "Servicios de limpieza de componentes de edificios",
+"similares": []
+},
+{
+"id": "76111800",
+"texto": "Limpieza de vehículos de transporte",
+"similares": []
+},
+{
+"id": "76121500",
+"texto": "Recolección y disposición de basuras",
+"similares": []
+},
+{
+"id": "76121600",
+"texto": "Disposición de desechos no peligrosos",
+"similares": []
+},
+{
+"id": "76121700",
+"texto": "Tratamiento de desechos líquidos",
+"similares": []
+},
+{
+"id": "76121900",
+"texto": "Disposición de desechos peligrosos",
+"similares": []
+},
+{
+"id": "76122000",
+"texto": "Servicios de basurero",
+"similares": []
+},
+{
+"id": "76122100",
+"texto": "Servicios de mezcla de desechos a combustible",
+"similares": []
+},
+{
+"id": "76122200",
+"texto": "Servicios de incineración de desechos",
+"similares": []
+},
+{
+"id": "76122300",
+"texto": "Servicios de reciclables",
+"similares": []
+},
+{
+"id": "76122400",
+"texto": "Honorarios de disposición y tratamiento de basuras",
+"similares": [
+"Servicios de disposición y tratamiento de basuras"
+]
+},
+{
+"id": "76131500",
+"texto": "Tratamiento de basura nuclear",
+"similares": []
+},
+{
+"id": "76131600",
+"texto": "Limpieza de derrames tóxicos",
+"similares": []
+},
+{
+"id": "76131700",
+"texto": "Limpieza de derrames de petróleo",
+"similares": []
+},
+{
+"id": "77101500",
+"texto": "Evaluación de impacto ambiental",
+"similares": []
+},
+{
+"id": "77101600",
+"texto": "Planeación ambiental",
+"similares": []
+},
+{
+"id": "77101700",
+"texto": "Servicios de asesoría ambiental",
+"similares": [
+"Servicios de consultoría ambiental"
+]
+},
+{
+"id": "77101800",
+"texto": "Auditoría ambiental",
+"similares": []
+},
+{
+"id": "77101900",
+"texto": "Servicios de investigación de contaminación",
+"similares": []
+},
+{
+"id": "77102000",
+"texto": "Servicios de reporte ambiental",
+"similares": []
+},
+{
+"id": "77111500",
+"texto": "Servicios de seguridad ambiental",
+"similares": []
+},
+{
+"id": "77111600",
+"texto": "Rehabilitación ambiental",
+"similares": []
+},
+{
+"id": "77121500",
+"texto": "Contaminación del aire",
+"similares": []
+},
+{
+"id": "77121600",
+"texto": "Contaminación del suelo",
+"similares": []
+},
+{
+"id": "77121700",
+"texto": "Contaminación del agua",
+"similares": []
+},
+{
+"id": "77131500",
+"texto": "Contaminación de petróleo",
+"similares": []
+},
+{
+"id": "77131600",
+"texto": "Contaminación auditiva",
+"similares": []
+},
+{
+"id": "77131700",
+"texto": "Contaminación de sustancias tóxicas",
+"similares": []
+},
+{
+"id": "78101500",
+"texto": "Transporte de carga aérea",
+"similares": []
+},
+{
+"id": "78101600",
+"texto": "Transporte de carga por ferrocarril",
+"similares": []
+},
+{
+"id": "78101700",
+"texto": "Transporte de carga por mar",
+"similares": []
+},
+{
+"id": "78101800",
+"texto": "Transporte de carga por carretera",
+"similares": []
+},
+{
+"id": "78101900",
+"texto": "Transporte de carga intermodal",
+"similares": []
+},
+{
+"id": "78102000",
+"texto": "Transporte de carga en naves espaciales",
+"similares": []
+},
+{
+"id": "78102100",
+"texto": "Servicios de oleoductos",
+"similares": []
+},
+{
+"id": "78102200",
+"texto": "Servicios postales de paqueteo y courrier",
+"similares": []
+},
+{
+"id": "78111500",
+"texto": "Transporte de pasajeros aérea",
+"similares": []
+},
+{
+"id": "78111600",
+"texto": "Transporte de pasajeros por ferrocarril",
+"similares": []
+},
+{
+"id": "78111700",
+"texto": "Transporte de pasajeros por mar",
+"similares": []
+},
+{
+"id": "78111900",
+"texto": "Transporte espacial",
+"similares": []
+},
+{
+"id": "78121500",
+"texto": "Empaque",
+"similares": []
+},
+{
+"id": "78121600",
+"texto": "Servicios de manejo de materiales",
+"similares": []
+},
+{
+"id": "78131500",
+"texto": "Bodegaje de productos agrícolas",
+"similares": []
+},
+{
+"id": "78131600",
+"texto": "Almacenamiento de bienes generales",
+"similares": []
+},
+{
+"id": "78131700",
+"texto": "Almacenamiento a granel",
+"similares": []
+},
+{
+"id": "78131800",
+"texto": "Bodegaje y almacenamiento especializado",
+"similares": []
+},
+{
+"id": "78141500",
+"texto": "Servicios de organización de transportes",
+"similares": []
+},
+{
+"id": "78141600",
+"texto": "Inspección",
+"similares": []
+},
+{
+"id": "78141700",
+"texto": "Servicios a la navegación",
+"similares": []
+},
+{
+"id": "78141800",
+"texto": "Servicios al terminal",
+"similares": []
+},
+{
+"id": "78141900",
+"texto": "Servicios de alquiler de contenedores de transporte",
+"similares": []
+},
+{
+"id": "78181500",
+"texto": "Servicios de mantenimiento y reparación de vehículos",
+"similares": [
+"Servicio de taller mecánico"
+]
+},
+{
+"id": "78181600",
+"texto": "Servicios de panel y pintura",
+"similares": [
+"Servicio de taller mecánico"
+]
+},
+{
+"id": "78181700",
+"texto": "Servicios de soporte de llenado de combustible de vehículos y almacenamiento de vehículos",
+"similares": []
+},
+{
+"id": "78181800",
+"texto": "Servicios de mantenimiento y reparación de aeronaves",
+"similares": []
+},
+{
+"id": "78181900",
+"texto": "Servicios de mantenimiento y reparación de equipo de navegación",
+"similares": []
+},
+{
+"id": "80101500",
+"texto": "Servicios de consultoría de negocios y administración corporativa",
+"similares": [
+"Servicios administrativos"
+]
+},
+{
+"id": "80101600",
+"texto": "Gerencia de proyectos",
+"similares": []
+},
+{
+"id": "80101700",
+"texto": "Gerencia industrial",
+"similares": []
+},
+{
+"id": "80111500",
+"texto": "Desarrollo de recursos humanos",
+"similares": [
+"Servicios de capacitación de personal"
+]
+},
+{
+"id": "80111600",
+"texto": "Servicios de personal temporal",
+"similares": [
+"Servicios de agencias de colocación de personal"
+]
+},
+{
+"id": "80111700",
+"texto": "Reclutamiento de personal",
+"similares": [
+"Servicios de agencias de colocación de personal"
+]
+},
+{
+"id": "80121500",
+"texto": "Servicios de derecho penal",
+"similares": [
+"Asesoría jurídica"
+]
+},
+{
+"id": "80121600",
+"texto": "Servicios de derecho comercial",
+"similares": [
+"Asesoría jurídica"
+]
+},
+{
+"id": "80121700",
+"texto": "Servicios de responsabilidad civil",
+"similares": [
+"Asesoría jurídica"
+]
+},
+{
+"id": "80121800",
+"texto": "Servicios de derecho de familia",
+"similares": [
+"Asesoría jurídica"
+]
+},
+{
+"id": "80121900",
+"texto": "Servicios de participación compensada legal",
+"similares": []
+},
+{
+"id": "80131500",
+"texto": "Alquiler y arrendamiento de propiedades o edificaciones",
+"similares": [
+"Arrendamiento de bienes inmuebles"
+]
+},
+{
+"id": "80131600",
+"texto": "Ventas de propiedades y edificios",
+"similares": []
+},
+{
+"id": "80131700",
+"texto": "Servicios de custodia y título",
+"similares": []
+},
+{
+"id": "80131800",
+"texto": "Servicios de administración inmobiliaria",
+"similares": []
+},
+{
+"id": "80141500",
+"texto": "Investigación de mercados",
+"similares": []
+},
+{
+"id": "80141600",
+"texto": "Actividades de ventas y promoción de negocios",
+"similares": [
+"Comisiones"
+]
+},
+{
+"id": "80141700",
+"texto": "Distribución",
+"similares": []
+},
+{
+"id": "80141800",
+"texto": "Servicios de correo",
+"similares": []
+},
+{
+"id": "80141900",
+"texto": "Exhibiciones y ferias comerciales",
+"similares": []
+},
+{
+"id": "80151500",
+"texto": "Facilitación del comercio",
+"similares": []
+},
+{
+"id": "80151600",
+"texto": "Servicios de comercio internacional",
+"similares": [
+"Comercio exterior"
+]
+},
+{
+"id": "80161500",
+"texto": "Servicios de apoyo gerencial",
+"similares": []
+},
+{
+"id": "80161600",
+"texto": "Supervisión de instalaciones de negocios",
+"similares": []
+},
+{
+"id": "80161700",
+"texto": "Servicios de recuperación de activos",
+"similares": []
+},
+{
+"id": "80161800",
+"texto": "Servicios de alquiler o arrendamiento de equipo de oficina",
+"similares": []
+},
+{
+"id": "81101500",
+"texto": "Ingeniería civil",
+"similares": []
+},
+{
+"id": "81101600",
+"texto": "Ingeniería mecánica",
+"similares": []
+},
+{
+"id": "81101700",
+"texto": "Ingeniería eléctrica y electrónica",
+"similares": []
+},
+{
+"id": "81101800",
+"texto": "Ingeniería química",
+"similares": []
+},
+{
+"id": "81101900",
+"texto": "Ingeniería de petróleos y gas",
+"similares": []
+},
+{
+"id": "81102000",
+"texto": "Ingeniería de minas",
+"similares": []
+},
+{
+"id": "81102100",
+"texto": "Ingeniería de océanos",
+"similares": []
+},
+{
+"id": "81102200",
+"texto": "Ingeniería de transporte",
+"similares": []
+},
+{
+"id": "81102300",
+"texto": "Ingeniería aeronáutica",
+"similares": []
+},
+{
+"id": "81102400",
+"texto": "Ingeniería de transmisión de energía eléctrica",
+"similares": []
+},
+{
+"id": "81102500",
+"texto": "Servicios de permisos",
+"similares": []
+},
+{
+"id": "81102600",
+"texto": "Servicios de muestreo",
+"similares": []
+},
+{
+"id": "81102700",
+"texto": "Servicios de diseño e ingeniería de sistemas instrumentados de control",
+"similares": []
+},
+{
+"id": "81111500",
+"texto": "Ingeniería de software o hardware",
+"similares": []
+},
+{
+"id": "81111600",
+"texto": "Programadores de computador",
+"similares": []
+},
+{
+"id": "81111700",
+"texto": "Sistemas de manejo de información MIS",
+"similares": []
+},
+{
+"id": "81111800",
+"texto": "Servicios de sistemas y administración de componentes de sistemas",
+"similares": []
+},
+{
+"id": "81111900",
+"texto": "Sistemas de recuperación de información",
+"similares": []
+},
+{
+"id": "81112000",
+"texto": "Servicios de datos",
+"similares": []
+},
+{
+"id": "81112100",
+"texto": "Servicios de internet",
+"similares": []
+},
+{
+"id": "81112200",
+"texto": "Mantenimiento y soporte de software",
+"similares": [
+"Mantenimiento y soporte de programas para computadoras"
+]
+},
+{
+"id": "81112300",
+"texto": "Mantenimiento y soporte de hardware de computador",
+"similares": [
+"Mantenimiento y soporte de programas para computadoras"
+]
+},
+{
+"id": "81112400",
+"texto": "Servicios de alquiler o arrendamiento de hardware de computador",
+"similares": []
+},
+{
+"id": "81112500",
+"texto": "Servicios de alquiler o arrendamiento de licencias de software de computador",
+"similares": []
+},
+{
+"id": "81121500",
+"texto": "Análisis económico",
+"similares": [
+"Servicio de análisis económico"
+]
+},
+{
+"id": "81121600",
+"texto": "Sistemas y emisiones monetarias",
+"similares": []
+},
+{
+"id": "81131500",
+"texto": "Metodología y Análisis",
+"similares": [
+"Servicios de metodología y análisis"
+]
+},
+{
+"id": "81141500",
+"texto": "Control de calidad",
+"similares": [
+"Servicios de control de calidad"
+]
+},
+{
+"id": "81141600",
+"texto": "Manejo de cadena de suministros",
+"similares": [
+"Servicios de manejo de cadena de suministros"
+]
+},
+{
+"id": "81141700",
+"texto": "Planeación y control de producción",
+"similares": [
+"Servicios de planeación y control de producción"
+]
+},
+{
+"id": "81141800",
+"texto": "Administración de instalaciones",
+"similares": [
+"Servicios de administración de instalaciones"
+]
+},
+{
+"id": "81141900",
+"texto": "Servicios de investigación y desarrollo de tecnología manufacturera",
+"similares": []
+},
+{
+"id": "81151500",
+"texto": "Meteorología",
+"similares": [
+"Servicios de meteorología"
+]
+},
+{
+"id": "81151600",
+"texto": "Cartografía",
+"similares": [
+"Servicios de cartografía"
+]
+},
+{
+"id": "81151700",
+"texto": "Geología",
+"similares": [
+"Servicios de geología"
+]
+},
+{
+"id": "81151800",
+"texto": "Oceanografía e hidrología",
+"similares": [
+"Servicios de oceanografía e hidrología"
+]
+},
+{
+"id": "81151900",
+"texto": "Geofísica",
+"similares": [
+"Servicios de geofísica"
+]
+},
+{
+"id": "81161500",
+"texto": "Servicios de administración de acceso",
+"similares": [
+"Servicios de administración de acceso a través de redes"
+]
+},
+{
+"id": "81161600",
+"texto": "Servicios de correo electrónico y mensajería",
+"similares": []
+},
+{
+"id": "81161700",
+"texto": "Servicios de telecomunicaciones",
+"similares": []
+},
+{
+"id": "81161800",
+"texto": "Servicios de alquiler o arrendamiento de equipos o plataformas de voz y datos o multimedia",
+"similares": []
+},
+{
+"id": "82101500",
+"texto": "Publicidad impresa",
+"similares": [
+"Servicios de publicidad impresa"
+]
+},
+{
+"id": "82101600",
+"texto": "Publicidad difundida",
+"similares": [
+"Servicios de publicidad difundida"
+]
+},
+{
+"id": "82101700",
+"texto": "Publicidad aérea",
+"similares": [
+"Servicios de publicidad aérea"
+]
+},
+{
+"id": "82101800",
+"texto": "Servicios de agencia de publicidad",
+"similares": []
+},
+{
+"id": "82101900",
+"texto": "Colocación y cumplimiento de medios",
+"similares": [
+"Servicios de colocación y cumplimiento en medios"
+]
+},
+{
+"id": "82111500",
+"texto": "Escritura técnica",
+"similares": [
+"Servicios de escritura técnica"
+]
+},
+{
+"id": "82111600",
+"texto": "Escritura no técnica",
+"similares": [
+"Servicios de escritura no técnica"
+]
+},
+{
+"id": "82111700",
+"texto": "Escritura creativa",
+"similares": [
+"Servicios de escritura creativa"
+]
+},
+{
+"id": "82111800",
+"texto": "Servicios editoriales y de soporte",
+"similares": []
+},
+{
+"id": "82111900",
+"texto": "Servicios de noticias y publicidad",
+"similares": []
+},
+{
+"id": "82112000",
+"texto": "Servicios de interpretación de idiomas de forma presencial",
+"similares": [
+"Servicios de traductores de idiomas"
+]
+},
+{
+"id": "82121500",
+"texto": "Impresión",
+"similares": []
+},
+{
+"id": "82121600",
+"texto": "Grabado",
+"similares": []
+},
+{
+"id": "82121700",
+"texto": "Fotocopiado",
+"similares": []
+},
+{
+"id": "82121800",
+"texto": "Publicación",
+"similares": []
+},
+{
+"id": "82121900",
+"texto": "Empaste de libros",
+"similares": []
+},
+{
+"id": "82131500",
+"texto": "Servicios de procesado de películas",
+"similares": []
+},
+{
+"id": "82131600",
+"texto": "Fotógrafos y cinematógrafos",
+"similares": []
+},
+{
+"id": "82141500",
+"texto": "Servicios de diseño artístico",
+"similares": []
+},
+{
+"id": "82141600",
+"texto": "Servicios de exhibición gráfica",
+"similares": []
+},
+{
+"id": "82151500",
+"texto": "Servicios de artes visuales",
+"similares": []
+},
+{
+"id": "82151600",
+"texto": "Artistas de circo",
+"similares": []
+},
+{
+"id": "82151700",
+"texto": "Profesionales de las artes escénicas",
+"similares": []
+},
+{
+"id": "83101500",
+"texto": "Servicios de acueducto y alcantarillado",
+"similares": [
+"Servicios de agua y alcantarillado"
+]
+},
+{
+"id": "83101600",
+"texto": "Servicios de petróleo y gas",
+"similares": []
+},
+{
+"id": "83101800",
+"texto": "Servicios eléctricos",
+"similares": []
+},
+{
+"id": "83101900",
+"texto": "Conservación de energía",
+"similares": []
+},
+{
+"id": "83111500",
+"texto": "Comunicaciones telefónicas locales y de larga distancia",
+"similares": []
+},
+{
+"id": "83111600",
+"texto": "Servicios de comunicaciones móviles",
+"similares": []
+},
+{
+"id": "83111700",
+"texto": "Servicios de facsímil y telégrafos",
+"similares": []
+},
+{
+"id": "83111800",
+"texto": "Servicios de televisión",
+"similares": []
+},
+{
+"id": "83111900",
+"texto": "Servicios de radio",
+"similares": []
+},
+{
+"id": "83112200",
+"texto": "Servicios mejorados de telecomunicaciones",
+"similares": []
+},
+{
+"id": "83112300",
+"texto": "Servicios de telecomunicaciones por fibra",
+"similares": []
+},
+{
+"id": "83112400",
+"texto": "Servicios de telecomunicaciones de marcado conmutado y circuito de línea dedicada alquilada",
+"similares": []
+},
+{
+"id": "83112500",
+"texto": "Capacidades de eje troncal",
+"similares": []
+},
+{
+"id": "83112600",
+"texto": "Acceso de clientes",
+"similares": [
+"Accesos digitales para clientes"
+]
+},
+{
+"id": "83121500",
+"texto": "Bibliotecas",
+"similares": []
+},
+{
+"id": "83121600",
+"texto": "Centros de información",
+"similares": []
+},
+{
+"id": "83121700",
+"texto": "Servicios de comunicación masiva",
+"similares": []
+},
+{
+"id": "84101500",
+"texto": "Asistencia de desarrollo",
+"similares": []
+},
+{
+"id": "84101600",
+"texto": "Financiación de ayudas",
+"similares": [
+"Ayuda financiera"
+]
+},
+{
+"id": "84101700",
+"texto": "Manejo de deuda",
+"similares": [
+"Intereses no provenientes del sistema financiero"
+]
+},
+{
+"id": "84111500",
+"texto": "Servicios contables",
+"similares": [
+"Honorarios contables"
+]
+},
+{
+"id": "84111600",
+"texto": "Servicios de auditoría",
+"similares": [
+"Honorarios contables"
+]
+},
+{
+"id": "84111700",
+"texto": "Finanzas corporativas",
+"similares": []
+},
+{
+"id": "84111800",
+"texto": "Asuntos y preparación de impuestos",
+"similares": []
+},
+{
+"id": "84121500",
+"texto": "Instituciones bancarias",
+"similares": []
+},
+{
+"id": "84121600",
+"texto": "Servicios de transferencia de fondos y canje y cambios",
+"similares": []
+},
+{
+"id": "84121700",
+"texto": "Asesoría de inversiones",
+"similares": []
+},
+{
+"id": "84121800",
+"texto": "Servicios de mercados de títulos valores y commodities",
+"similares": []
+},
+{
+"id": "84121900",
+"texto": "Banca hipotecaria",
+"similares": []
+},
+{
+"id": "84122000",
+"texto": "Servicios de cajillas de seguridad",
+"similares": []
+},
+{
+"id": "84131500",
+"texto": "Servicios de seguros para estructuras y propiedades y posesiones",
+"similares": []
+},
+{
+"id": "84131700",
+"texto": "Fondos de pensiones",
+"similares": []
+},
+{
+"id": "84141500",
+"texto": "Agencias  de crédito gubernamental",
+"similares": []
+},
+{
+"id": "84141600",
+"texto": "Agencias de crédito personal",
+"similares": [
+"Agencias de crédito personal o monederos electrónicos"
+]
+},
+{
+"id": "84141700",
+"texto": "Agencias de crédito comercial",
+"similares": []
+},
+{
+"id": "85111500",
+"texto": "Prevención y control de enfermedades contagiosas",
+"similares": []
+},
+{
+"id": "85111600",
+"texto": "Prevención y control de enfermedades no contagiosas",
+"similares": []
+},
+{
+"id": "85111700",
+"texto": "Manejo y control de vectores de enfermedad",
+"similares": []
+},
+{
+"id": "85121600",
+"texto": "Servicios médicos de doctores especialistas",
+"similares": [
+"Honorarios médicos"
+]
+},
+{
+"id": "85121700",
+"texto": "Servicios de prestadores especialistas de servicios de salud",
+"similares": [
+"Honorarios médicos"
+]
+},
+{
+"id": "85121800",
+"texto": "Laboratorios médicos",
+"similares": [
+"Servicios de análisis clínicos"
+]
+},
+{
+"id": "85121900",
+"texto": "Farmacéuticos",
+"similares": []
+},
+{
+"id": "85122000",
+"texto": "Servicios dentales",
+"similares": [
+"Honorarios médicos"
+]
+},
+{
+"id": "85122100",
+"texto": "Servicios de rehabilitación",
+"similares": []
+},
+{
+"id": "85122200",
+"texto": "Servicios de evaluación y valoración de salud individual",
+"similares": []
+},
+{
+"id": "85131500",
+"texto": "Servicios de medicina experimental",
+"similares": []
+},
+{
+"id": "85131600",
+"texto": "Ética médica",
+"similares": []
+},
+{
+"id": "85131700",
+"texto": "Ciencia e investigación médica",
+"similares": []
+},
+{
+"id": "85141500",
+"texto": "Curanderos",
+"similares": []
+},
+{
+"id": "85141600",
+"texto": "Tratamientos herbales",
+"similares": []
+},
+{
+"id": "85141700",
+"texto": "Práctica homeopática",
+"similares": [
+"Servicios médicos de homeopatía"
+]
+},
+{
+"id": "85151500",
+"texto": "Tecnología de alimentos",
+"similares": []
+},
+{
+"id": "85151600",
+"texto": "Asuntos nutricionales",
+"similares": []
+},
+{
+"id": "85151700",
+"texto": "Planeación y ayuda de política de alimentos",
+"similares": []
+},
+{
+"id": "85161500",
+"texto": "Reparación de equipo médico o quirúrgico",
+"similares": []
+},
+{
+"id": "85171500",
+"texto": "Servicios funerarios y asociados",
+"similares": []
+},
+{
+"id": "85171600",
+"texto": "Cuidado en hospicios",
+"similares": []
+},
+{
+"id": "86101500",
+"texto": "Servicios de entrenamiento en Agricultura y silvicultura y otros recursos naturales",
+"similares": []
+},
+{
+"id": "86101600",
+"texto": "Servicios de capacitación vocacional científica",
+"similares": []
+},
+{
+"id": "86101700",
+"texto": "Servicios de capacitación vocacional no - científica",
+"similares": []
+},
+{
+"id": "86101800",
+"texto": "Entrenamiento en servicio y desarrollo de mano de obra",
+"similares": []
+},
+{
+"id": "86111500",
+"texto": "Servicios de aprendizaje a distancia",
+"similares": [
+"Colegiaturas"
+]
+},
+{
+"id": "86111600",
+"texto": "Educación de adultos",
+"similares": []
+},
+{
+"id": "86111700",
+"texto": "Educación de idiomas",
+"similares": []
+},
+{
+"id": "86111800",
+"texto": "Intercambios estudiantiles",
+"similares": []
+},
+{
+"id": "86121500",
+"texto": "Escuelas preescolares, primarias y secundarias",
+"similares": [
+"Colegiaturas"
+]
+},
+{
+"id": "86121600",
+"texto": "Bachillerato o profesional técnico",
+"similares": [
+"Colegiaturas"
+]
+},
+{
+"id": "86121700",
+"texto": "Universidades y politécnicos",
+"similares": [
+"Colegiaturas"
+]
+},
+{
+"id": "86121800",
+"texto": "Escuelas profesionales",
+"similares": [
+"Colegiaturas"
+]
+},
+{
+"id": "86131500",
+"texto": "Bellas Artes",
+"similares": []
+},
+{
+"id": "86131600",
+"texto": "Música y drama",
+"similares": [
+"Renta o alquiler de instrumentos musicales"
+]
+},
+{
+"id": "86131700",
+"texto": "Conducción de vehículos, buques y aeronaves",
+"similares": []
+},
+{
+"id": "86131800",
+"texto": "Educación militar",
+"similares": []
+},
+{
+"id": "86131900",
+"texto": "Escuelas para gente con discapacidades",
+"similares": [
+"Colegiaturas"
+]
+},
+{
+"id": "86132000",
+"texto": "Servicios de educación y capacitación en administración",
+"similares": []
+},
+{
+"id": "86141500",
+"texto": "Servicios de guía educativa",
+"similares": [
+"Honorarios de profesores o catedráticos"
+]
+},
+{
+"id": "86141600",
+"texto": "Organizaciones de estudiantes",
+"similares": []
+},
+{
+"id": "86141700",
+"texto": "Tecnología educacional",
+"similares": []
+},
+{
+"id": "90101500",
+"texto": "Establecimientos para comer y beber",
+"similares": [
+"Consumo de alimentos y bebidas"
+]
+},
+{
+"id": "90101600",
+"texto": "Servicios de banquetes y catering",
+"similares": []
+},
+{
+"id": "90101700",
+"texto": "Servicios de cafetería",
+"similares": []
+},
+{
+"id": "90101800",
+"texto": "Servicios de comida para llevar y a domicilio",
+"similares": []
+},
+{
+"id": "90111500",
+"texto": "Hoteles y moteles y pensiones",
+"similares": []
+},
+{
+"id": "90111600",
+"texto": "Facilidades para encuentros",
+"similares": []
+},
+{
+"id": "90111700",
+"texto": "Facilidades para acampar",
+"similares": [
+"Instalaciones para acampar"
+]
+},
+{
+"id": "90111800",
+"texto": "Cuartos de hotel",
+"similares": []
+},
+{
+"id": "90121500",
+"texto": "Agentes de viajes",
+"similares": []
+},
+{
+"id": "90121600",
+"texto": "Asistencia en documentos de viajes",
+"similares": []
+},
+{
+"id": "90121700",
+"texto": "Guías e intérpretes",
+"similares": []
+},
+{
+"id": "90121800",
+"texto": "Servicios de asistencia de emergencia en viajes",
+"similares": []
+},
+{
+"id": "90131500",
+"texto": "Actuaciones en vivo",
+"similares": []
+},
+{
+"id": "90131600",
+"texto": "Actuaciones grabadas o películas",
+"similares": []
+},
+{
+"id": "90141500",
+"texto": "Eventos profesionales deportivos",
+"similares": []
+},
+{
+"id": "90141600",
+"texto": "Promoción y patrocinio de eventos deportivos",
+"similares": []
+},
+{
+"id": "90141700",
+"texto": "Deportes aficionados y recreacionales",
+"similares": []
+},
+{
+"id": "90151500",
+"texto": "Atracciones turísticas",
+"similares": []
+},
+{
+"id": "90151600",
+"texto": "Shows viajeros",
+"similares": []
+},
+{
+"id": "90151700",
+"texto": "Parques de diversiones",
+"similares": []
+},
+{
+"id": "90151800",
+"texto": "Carnavales y ferias",
+"similares": []
+},
+{
+"id": "90151900",
+"texto": "Establecimientos de Juegos de azar y de apuestas",
+"similares": []
+},
+{
+"id": "90152000",
+"texto": "Clubes nocturnos y salones de baile",
+"similares": []
+},
+{
+"id": "90152100",
+"texto": "Servicios de conserjería",
+"similares": []
+},
+{
+"id": "91101500",
+"texto": "Facilidades de spa y ejercicios y rejuvenecimiento",
+"similares": []
+},
+{
+"id": "91101600",
+"texto": "Cuidado facial y corporal",
+"similares": []
+},
+{
+"id": "91101700",
+"texto": "Cuidado del pelo",
+"similares": []
+},
+{
+"id": "91101800",
+"texto": "Alquiler de ropa",
+"similares": []
+},
+{
+"id": "91101900",
+"texto": "Consultores de modas",
+"similares": [
+"Servicios de diseños de moda y otros diseños especializados"
+]
+},
+{
+"id": "91111500",
+"texto": "Servicios de lavandería",
+"similares": []
+},
+{
+"id": "91111600",
+"texto": "Asistencia y cuidado del hogar",
+"similares": [
+"Servicios de cerrajería"
+]
+},
+{
+"id": "91111700",
+"texto": "Servicios de compra y trueque de consumo",
+"similares": []
+},
+{
+"id": "91111800",
+"texto": "Cuidado y almacenamiento de ítems personales",
+"similares": [
+"Cuidado y almacenamiento de artículos personales"
+]
+},
+{
+"id": "91111900",
+"texto": "Servicios de cuidado temporal",
+"similares": []
+},
+{
+"id": "92101500",
+"texto": "Servicios de policía",
+"similares": []
+},
+{
+"id": "92101600",
+"texto": "Servicios de bomberos",
+"similares": []
+},
+{
+"id": "92101700",
+"texto": "Sistemas de cárceles y prisiones",
+"similares": []
+},
+{
+"id": "92101800",
+"texto": "Sistemas judiciales",
+"similares": []
+},
+{
+"id": "92101900",
+"texto": "Servicios de rescate",
+"similares": []
+},
+{
+"id": "92111800",
+"texto": "Personal y disciplina militar",
+"similares": []
+},
+{
+"id": "92121500",
+"texto": "Servicios de guardias",
+"similares": []
+},
+{
+"id": "92121600",
+"texto": "Servicios de detectives",
+"similares": []
+},
+{
+"id": "92121700",
+"texto": "Servicios de sistemas de seguridad",
+"similares": []
+},
+{
+"id": "92121800",
+"texto": "Servicios de Carros blindados y transporte de valores",
+"similares": []
+},
+{
+"id": "92121900",
+"texto": "Servicios de seguridad marina",
+"similares": []
+},
+{
+"id": "93101500",
+"texto": "Cuerpos políticos",
+"similares": []
+},
+{
+"id": "93121500",
+"texto": "Diplomacia",
+"similares": []
+},
+{
+"id": "93121600",
+"texto": "Relaciones internacionales y cooperación",
+"similares": []
+},
+{
+"id": "93121700",
+"texto": "Organizaciones internacionales",
+"similares": []
+},
+{
+"id": "93131500",
+"texto": "Programas de refugiados",
+"similares": []
+},
+{
+"id": "93131600",
+"texto": "Planeación y programas de políticas de alimentación y nutrición",
+"similares": []
+},
+{
+"id": "93131700",
+"texto": "Programas de salud",
+"similares": []
+},
+{
+"id": "93131800",
+"texto": "Preparación y alivio de desastres",
+"similares": []
+},
+{
+"id": "93141500",
+"texto": "Desarrollo y servicios sociales",
+"similares": []
+},
+{
+"id": "93141600",
+"texto": "Población",
+"similares": []
+},
+{
+"id": "93141700",
+"texto": "Cultura",
+"similares": []
+},
+{
+"id": "93141800",
+"texto": "Empleo",
+"similares": []
+},
+{
+"id": "93141900",
+"texto": "Desarrollo rural",
+"similares": []
+},
+{
+"id": "93142000",
+"texto": "Desarrollo urbano",
+"similares": []
+},
+{
+"id": "93142100",
+"texto": "Desarrollo regional",
+"similares": []
+},
+{
+"id": "93151500",
+"texto": "Administración pública",
+"similares": []
+},
+{
+"id": "93151600",
+"texto": "Finanzas públicas",
+"similares": []
+},
+{
+"id": "93161500",
+"texto": "Impuesto de renta",
+"similares": []
+},
+{
+"id": "93161600",
+"texto": "Impuestos distintos del impuesto de renta",
+"similares": []
+},
+{
+"id": "93161700",
+"texto": "Administración tributaria",
+"similares": []
+},
+{
+"id": "93161800",
+"texto": "Temas tributarios",
+"similares": []
+},
+{
+"id": "93171500",
+"texto": "Política comercial",
+"similares": []
+},
+{
+"id": "93171600",
+"texto": "Comercio internacional",
+"similares": []
+},
+{
+"id": "93171700",
+"texto": "Administración y cumplimiento aduanero",
+"similares": []
+},
+{
+"id": "93171800",
+"texto": "Análisis de comercio",
+"similares": []
+},
+{
+"id": "94101500",
+"texto": "Asociaciones de negocios",
+"similares": [
+"Agrupaciones y cámaras representativas"
+]
+},
+{
+"id": "94101600",
+"texto": "Asociaciones profesionales",
+"similares": [
+"Agrupaciones y colegios de profesionistas"
+]
+},
+{
+"id": "94101700",
+"texto": "Asociaciones de personal",
+"similares": []
+},
+{
+"id": "94101800",
+"texto": "Sindicatos",
+"similares": []
+},
+{
+"id": "94111700",
+"texto": "Residencias religiosas",
+"similares": []
+},
+{
+"id": "94111800",
+"texto": "Organizaciones y servicios de peregrinaje",
+"similares": []
+},
+{
+"id": "94111900",
+"texto": "Servicios misioneros",
+"similares": []
+},
+{
+"id": "94112000",
+"texto": "Servicios confesionarios",
+"similares": []
+},
+{
+"id": "94121500",
+"texto": "Clubes deportivos",
+"similares": []
+},
+{
+"id": "94121600",
+"texto": "Clubes de hobbies",
+"similares": []
+},
+{
+"id": "94121700",
+"texto": "Clubes de aficionados",
+"similares": []
+},
+{
+"id": "94121800",
+"texto": "Clubes sociales",
+"similares": []
+},
+{
+"id": "94131500",
+"texto": "Organizaciones no gubernamentales",
+"similares": []
+},
+{
+"id": "94131600",
+"texto": "Organizaciones de caridad",
+"similares": []
+},
+{
+"id": "94131700",
+"texto": "Asociaciones verdes",
+"similares": []
+},
+{
+"id": "94131800",
+"texto": "Movimientos",
+"similares": []
+},
+{
+"id": "94131900",
+"texto": "Asociaciones protectoras de animales",
+"similares": []
+},
+{
+"id": "94132000",
+"texto": "Asociaciones de defensa y promoción de los derechos humanos",
+"similares": []
+},
+{
+"id": "95101500",
+"texto": "Lotes residenciales",
+"similares": []
+},
+{
+"id": "95101600",
+"texto": "Lotes comerciales",
+"similares": []
+},
+{
+"id": "95101700",
+"texto": "Lotes industriales",
+"similares": []
+},
+{
+"id": "95101800",
+"texto": "Lotes de terrenos gubernamentales",
+"similares": []
+},
+{
+"id": "95101900",
+"texto": "Tierras agrícolas",
+"similares": []
+},
+{
+"id": "95111500",
+"texto": "Vías de tráfico limitado",
+"similares": []
+},
+{
+"id": "95111600",
+"texto": "Vías de tráfico abierto",
+"similares": []
+},
+{
+"id": "95121500",
+"texto": "Edificios y estructuras comerciales y de entretenimiento",
+"similares": []
+},
+{
+"id": "95121600",
+"texto": "Edificios y estructuras de transporte",
+"similares": []
+},
+{
+"id": "95121700",
+"texto": "Edificios y estructuras públicos",
+"similares": []
+},
+{
+"id": "95121800",
+"texto": "Edificios y estructuras utilitarios",
+"similares": []
+},
+{
+"id": "95121900",
+"texto": "Edificios y estructuras educacionales y de administración",
+"similares": []
+},
+{
+"id": "95122000",
+"texto": "Edificios y estructuras hospitalarias",
+"similares": []
+},
+{
+"id": "95122100",
+"texto": "Edificios y estructuras de acomodaciones",
+"similares": []
+},
+{
+"id": "95122300",
+"texto": "Edificios y estructuras de salud y deportivas",
+"similares": []
+},
+{
+"id": "95122400",
+"texto": "Edificios y estructuras industriales",
+"similares": []
+},
+{
+"id": "95122500",
+"texto": "Edificios y estructuras agrícolas y de cultivos y pesca",
+"similares": []
+},
+{
+"id": "95122600",
+"texto": "Edificios y estructuras religiosas",
+"similares": []
+},
+{
+"id": "95122700",
+"texto": "Edificios y estructuras de defensa",
+"similares": []
+},
+{
+"id": "95131500",
+"texto": "Tarimas y graderías",
+"similares": []
+},
+{
+"id": "95131600",
+"texto": "Edificios y estructuras comerciales e industriales portátiles",
+"similares": []
+},
+{
+"id": "95131700",
+"texto": "Tiendas carpas y estructuras de membrana",
+"similares": []
+},
+{
+"id": "95141500",
+"texto": "Edificios y estructuras prefabricados para fincas",
+"similares": []
+},
+{
+"id": "95141600",
+"texto": "Edificios y estructuras prefabricados residenciales",
+"similares": []
+},
+{
+"id": "95141700",
+"texto": "Edificios y estructuras prefabricados comerciales e industriales",
+"similares": []
+},
+{
+"id": "95141800",
+"texto": "Edificios y estructuras prefabricados de emergencia y alivio",
+"similares": []
+},
+{
+"id": "95141900",
+"texto": "Edificios y estructuras prefabricados médicos",
+"similares": []
+}
+]

@@ -1,0 +1,7 @@
+.venv/
+adapters/
+fused/
+logs/
+data/catalogos/
+__pycache__/
+.DS_Store

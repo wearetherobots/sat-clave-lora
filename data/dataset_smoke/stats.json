@@ -1,0 +1,11 @@
+{
+  "scope": "services-classes",
+  "claves": 515,
+  "train": 2589,
+  "valid": 514,
+  "test": 515,
+  "teacher_claves_covered": 0,
+  "dropped_duplicate_officials": [],
+  "avg_variants_per_clave": 7.03,
+  "approx_iters_per_epoch_batch4": 648
+}
