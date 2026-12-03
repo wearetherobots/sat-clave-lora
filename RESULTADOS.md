@@ -192,3 +192,6 @@ claves que ya ha usado) además del concepto, y volver a medir contra el test re
 línea base a superar es 59.41%, la de asignar la clase más frecuente del emisor. Probar
 con diez candidatas queda en segundo plano: el problema no es cuántas candidatas se
 proponen, es que la búsqueda por texto no encuentra la clave.
+
+El diseño de esa ronda, con los criterios de éxito fijados antes de correrla, está en
+[RONDA3.md](RONDA3.md).
