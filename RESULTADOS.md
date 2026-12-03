@@ -1,13 +1,18 @@
 # Resultados: fine-tuning local para asignar la clave de producto o servicio del SAT
 
 Registro del experimento que WATR corrió del 18 al 21 de noviembre de 2026, con una
-segunda ronda el 2 y 3 de diciembre. Todos los
+segunda ronda el 2 y 3 de diciembre y una validación con facturas reales el 3 de
+diciembre. Todos los
 números salen de los archivos de `results/` de este repositorio, con una excepción:
 las dos cifras de la variante kNN las imprime `scripts/eval_knn.py` y no se guardan.
 
 **Resultado en una línea:** un adaptador LoRA entrenado para *elegir* entre las claves
 que propone una búsqueda acierta 73.98%, contra 58.45% del adaptador que memoriza las
 claves y 54.37% de la búsqueda sola.
+
+**Eso es sobre el test sintético. Con facturas reales no se sostiene:** sobre 372
+conceptos de CFDI reales, el mismo adaptador acierta 15.86%, el que memoriza 15.59% y
+la búsqueda 10.22%. El detalle está en la sección "Validación con facturas reales".
 
 ## Qué medimos
 
@@ -107,6 +112,49 @@ En la primera ronda habíamos medido que al menos uno de los dos sistemas acerta
    30 iteraciones al cambiar el formato de la entrada, y 300 iteraciones después seguía
    peor que al empezar. Se detuvo y se relanzó con 3e-5 y arranque gradual.
 
+## Validación con facturas reales
+
+El 3 de diciembre medimos los tres sistemas, sin reentrenar nada, contra conceptos de
+CFDI reales: facturas emitidas y recibidas que están en la contabilidad de WATR de 2025
+y en un expediente de otra empresa. Los conceptos no se publican; aquí solo van los
+agregados.
+
+Cómo se armó el test:
+
+- 1,478 conceptos distintos extraídos de los XML. 598 quedaron fuera porque su clave no
+  pertenece a las 515 clases de servicios del experimento, y 16 por usar la clave
+  genérica 01010101.
+- Quedaron 372 conceptos de 100 emisores distintos, en 62 clases. Se quitaron
+  repeticiones (mismo texto sin dígitos y misma clase) y se limitó a 8 conceptos por
+  emisor y clase.
+- Las facturas reales traen la clave a 8 dígitos. Como el experimento trabaja a nivel
+  clase, el objetivo es la clase de esa clave (los primeros 6 dígitos más `00`). En 160
+  de los 372 casos la factura ya traía la clave a nivel clase.
+
+| Sistema | Acierto exacto | Familia (4 dígitos) | Segmento (2 dígitos) |
+|---|---|---|---|
+| Búsqueda por embeddings | 10.22 | 17.74 | 29.03 |
+| Adaptador que memoriza | 15.59 | 25.54 | 39.78 |
+| Adaptador que elige entre candidatas | 15.86 | 24.46 | 39.52 |
+| Sin modelo: la clase más frecuente del mismo emisor | 59.41 | no medido | no medido |
+
+Lo que explica la caída:
+
+- **La búsqueda casi nunca propone la clave correcta.** Está entre las cinco candidatas
+  en 18.55% de los casos reales, contra 76.7% en el test sintético. Cuando sí está, el
+  adaptador la elige 44.93% de las veces (69 casos); cuando no, acierta 9.24% (303 casos).
+- **El texto real no describe el servicio.** Los conceptos reales tienen una mediana de
+  5 palabras y muchos son del tipo "Fee Mayo 2025", el nombre de un platillo o un número
+  de póliza. El test sintético se escribió a partir de la descripción oficial de cada
+  clave, así que siempre traía la pista.
+- **La señal está en quién factura, no en qué dice el concepto.** Asignar a cada
+  concepto la clase más frecuente entre los otros conceptos del mismo emisor acierta
+  59.41% sin ningún modelo (67.17% en los 329 casos donde el emisor tiene otro concepto
+  en el test). Ningún sistema de este experimento usa al emisor.
+- **Las claves reales tienen ruido.** Quien factura elige la clave con criterio propio,
+  y dos emisores pueden usar claves distintas para el mismo servicio. Parte del error es
+  desacuerdo con la etiqueta, y no lo medimos.
+
 ## Lo que aprendimos
 
 - Con los mismos datos nuevos, el adaptador subió 19 puntos (de 39.61 a 58.45) y la
@@ -121,7 +169,11 @@ En la primera ronda habíamos medido que al menos uno de los dos sistemas acerta
 ## Límites
 
 - El test realista es sintético: lo escribió un modelo de 27 mil millones de
-  parámetros y trae ruido. Falta validar con conceptos de facturas reales.
+  parámetros y trae ruido. La validación con facturas reales da un resultado muy
+  distinto: 15.86% en lugar de 73.98%.
+- El test real viene de pocas fuentes: 372 conceptos, la mayoría de la contabilidad de
+  una sola empresa. Sirve para ver que el resultado sintético no se traslada, no para
+  estimar el acierto en otra empresa.
 - 73.98% de acierto exacto no alcanza para operar sin supervisión: uno de cada cuatro
   casos sigue necesitando revisión.
 - El mismo test de 515 ejemplos se usó en las dos rondas. No se ajustó nada mirando sus
@@ -135,10 +187,8 @@ En la primera ronda habíamos medido que al menos uno de los dos sistemas acerta
 
 ## Siguiente paso
 
-Medir contra conceptos de facturas reales, y probar con diez candidatas en lugar de
-cinco para que la clave correcta esté en la lista con más frecuencia.
-
-## Cómo reproducirlo
-
-Ver `README.md`. Las predicciones de cada corrida están en `results/preds_*.jsonl`, y
-la tabla que genera el script de evaluación, en `results/RESULTS.md`.
+Cambiar la entrada, no el modelo: darle al sistema el emisor (su RFC, su giro y las
+claves que ya ha usado) además del concepto, y volver a medir contra el test real. La
+línea base a superar es 59.41%, la de asignar la clase más frecuente del emisor. Probar
+con diez candidatas queda en segundo plano: el problema no es cuántas candidatas se
+proponen, es que la búsqueda por texto no encuentra la clave.

@@ -5,3 +5,7 @@ logs/
 data/catalogos/
 __pycache__/
 .DS_Store
+
+# datos reales de clientes: nunca al repo
+data/real/
+results/preds_real*

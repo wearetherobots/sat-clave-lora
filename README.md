@@ -6,6 +6,11 @@ búsqueda por embeddings que no requiere entrenamiento.
 
 **El reporte completo, con lo que salió mal, está en [RESULTADOS.md](RESULTADOS.md).**
 
+> **Actualización del 3 de diciembre de 2026.** Las cifras de la tabla son sobre un test
+> sintético. Contra 372 conceptos de facturas reales el mejor adaptador acierta 15.86%, y
+> una regla sin modelo (la clase más frecuente del mismo emisor) acierta 59.41%. Está en
+> la sección "Validación con facturas reales" del reporte.
+
 ## Resultado en una tabla
 
 Acierto exacto (%) sobre 515 claves de clase de servicios, 515 ejemplos por test.
