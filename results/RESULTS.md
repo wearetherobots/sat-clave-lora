@@ -10,3 +10,4 @@
 | e5-real3 | retrieval | 515 | **54.37** | 54.37 | 63.5 | 70.87 | 76.7 | 0.0 | intfloat/multilingual-e5-base, index = texto + similares |
 | smoke3-real3 | model | 515 | **39.61** | 39.61 | 58.64 | 72.04 | — | 0.0 | Qwen/Qwen3-8B / adapters/smoke3; 2.3 ex/s |
 | smokev3-real3 | model | 515 | **58.45** | 58.45 | 74.17 | 81.94 | — | 0.0 | Qwen/Qwen3-8B / adapters/smoke_v3; 2.8 ex/s |
+| rerank-real3 | rerank-model | 515 | **73.98** | 73.98 | 80.97 | 85.83 | 76.7 | 0.0 | Qwen/Qwen3-8B / adapters/rerank; con candidatas: dentro 80.76 (n=395), fuera 51.67 (n=120); 2.1 ex/s |

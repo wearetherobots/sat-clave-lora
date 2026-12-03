@@ -16,10 +16,11 @@ Acierto exacto (%) sobre 515 claves de clase de servicios, 515 ejemplos por test
 | Adaptador LoRA, 3.5 épocas, sin datos sintéticos realistas | 81.36 | 39.61 |
 | Búsqueda por embeddings sobre descripciones oficiales | 91.84 | 54.37 |
 | Búsqueda con ejemplos de entrenamiento en el índice (kNN) | no medido | 32.43 |
-| **Adaptador LoRA reentrenado con datos sintéticos realistas** | no medido | **58.45** |
+| Adaptador LoRA reentrenado con datos sintéticos realistas | no medido | 58.45 |
+| **Adaptador LoRA que elige entre cinco candidatas de la búsqueda** | no medido | **73.98** |
 
-La búsqueda le ganó al modelo en el test fácil. En el realista, el adaptador
-reentrenado quedó 4 puntos arriba. Es un experimento sobre 515 de las 52,513 claves del
+La búsqueda le ganó al modelo en el test fácil. En el realista, el adaptador que
+memoriza quedó 4 puntos arriba, y el que elige entre candidatas, casi 20. Es un experimento sobre 515 de las 52,513 claves del
 catálogo, con un test sintético; no es un producto.
 
 ## Qué hay aquí
@@ -30,6 +31,7 @@ results/RESULTS.md         la tabla tal como la genera scripts/eval.py
 results/preds_*.jsonl      las predicciones de cada corrida (concepto, clave correcta, predicción)
 data/dataset_smoke/        test fácil: variantes por reglas sobre el texto oficial
 data/dataset_smoke_v3/     test realista: con conceptos escritos por un modelo maestro
+data/dataset_rerank_v3/    el test realista con cinco candidatas por ejemplo
 data/teacher_variants*.jsonl   lo que escribió el maestro (la versión contaminada se conserva)
 scripts/                   construcción del dataset, maestro, evaluación
 configs/, train.sh         entrenamiento con mlx-lm
@@ -57,6 +59,17 @@ python scripts/eval.py --mode retrieval --run busqueda \
 python scripts/eval_knn.py data/dataset_smoke_v3
 ```
 
+La versión que elige entre candidatas (parte de un adaptador ya entrenado; ver
+`configs/lora_rerank.yaml`):
+
+```bash
+python scripts/build_rerank_dataset.py --src data/dataset_smoke_v3 --out data/dataset_rerank_v3
+mlx_lm.lora --config configs/lora_rerank.yaml
+python scripts/eval_rerank.py --run rerank --adapter-path adapters/rerank
+```
+
+Para consultar un modelo fusionado de forma interactiva: `python scripts/ask.py`.
+
 El adaptador de 58.45% no salió de cero: partió de uno entrenado 3.5 épocas sobre
 `data/dataset_smoke` y siguió 2,500 iteraciones sobre `data/dataset_smoke_v3`.
 
@@ -64,6 +77,10 @@ Para regenerar los datos desde el catálogo, `scripts/build_dataset.py` descarga
 catálogos del SAT publicados por [phpcfdi/resources-sat-catalogs](https://github.com/phpcfdi/resources-sat-catalogs).
 El modelo maestro se sirve con cualquier endpoint compatible con OpenAI; ver
 `scripts/augment_teacher.py`.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
 
 ## Créditos
 

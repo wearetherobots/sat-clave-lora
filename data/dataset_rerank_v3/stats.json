@@ -1,0 +1,20 @@
+{
+  "src": "data/dataset_smoke_v3",
+  "k": 5,
+  "embed_model": "intfloat/multilingual-e5-base",
+  "train": {
+    "n": 5150,
+    "correcta_entre_candidatas_pct": 87.9,
+    "busqueda_top1_pct": 75.36
+  },
+  "valid": {
+    "n": 515,
+    "correcta_entre_candidatas_pct": 78.83,
+    "busqueda_top1_pct": 57.67
+  },
+  "test": {
+    "n": 515,
+    "correcta_entre_candidatas_pct": 76.7,
+    "busqueda_top1_pct": 54.37
+  }
+}
