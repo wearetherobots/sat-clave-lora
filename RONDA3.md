@@ -3,6 +3,11 @@
 Diseño escrito el 3 de diciembre de 2026, antes de correr nada. Se publica primero para
 que los criterios de éxito queden fijados antes de ver resultados.
 
+> **Resultado (3 de diciembre de 2026).** Se corrió con los datos disponibles: S1 acierta
+> 78.44%, S0 68.81% y S2 14.68% sobre 218 conceptos. El detalle y el veredicto contra
+> estos criterios están en la sección "Ronda 3" de [RESULTADOS.md](RESULTADOS.md).
+> Lo de abajo es el diseño tal como se escribió antes de correr.
+
 ## La pregunta
 
 ¿Cuánto sube el acierto si el sistema sabe quién factura, además de qué dice el concepto?

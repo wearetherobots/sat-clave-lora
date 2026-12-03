@@ -1,8 +1,8 @@
 # Resultados: fine-tuning local para asignar la clave de producto o servicio del SAT
 
 Registro del experimento que WATR corrió del 18 al 21 de noviembre de 2026, con una
-segunda ronda el 2 y 3 de diciembre y una validación con facturas reales el 3 de
-diciembre. Todos los
+segunda ronda el 2 y 3 de diciembre, y una validación con facturas reales y una tercera
+ronda el 3 de diciembre. Todos los
 números salen de los archivos de `results/` de este repositorio, con una excepción:
 las dos cifras de la variante kNN las imprime `scripts/eval_knn.py` y no se guardan.
 
@@ -13,6 +13,11 @@ claves y 54.37% de la búsqueda sola.
 **Eso es sobre el test sintético. Con facturas reales no se sostiene:** sobre 372
 conceptos de CFDI reales, el mismo adaptador acierta 15.86%, el que memoriza 15.59% y
 la búsqueda 10.22%. El detalle está en la sección "Validación con facturas reales".
+
+**Ronda 3, con el emisor como entrada:** buscar el concepto más parecido dentro del
+historial del mismo emisor, sin entrenar nada, acierta 78.44% sobre 218 conceptos
+reales posteriores a la fecha de corte. El adaptador entrenado acierta 14.68% en ese
+mismo test. El detalle está en la sección "Ronda 3".
 
 ## Qué medimos
 
@@ -155,6 +160,64 @@ Lo que explica la caída:
   y dos emisores pueden usar claves distintas para el mismo servicio. Parte del error es
   desacuerdo con la etiqueta, y no lo medimos.
 
+## Ronda 3: el emisor como entrada
+
+El diseño y los criterios se publicaron antes de correrla, en [RONDA3.md](RONDA3.md).
+Se corrió el 3 de diciembre con los datos que ya había, sin entrenar nada.
+
+Datos y partición:
+
+- Se reextrajeron los mismos CFDI con fecha y tipo de comprobante: 2,733 comprobantes
+  únicos y 3,251 conceptos contando repeticiones. Quitando complementos de pago, nómina y
+  la clave genérica quedan 2,450; dentro de las 515 clases del experimento, 1,541.
+- Historial: todo lo anterior al 1 de octubre de 2025, 1,157 conceptos de 91 emisores,
+  con repeticiones.
+- Test: lo posterior a esa fecha, sin repetir concepto por emisor: 218 conceptos de 74
+  emisores.
+
+Acierto exacto a nivel clase:
+
+| Sistema | Total (218) | Clase ya vista en el emisor (161) | Emisor sin historial (53) | Emitidas (72) | Recibidas (146) | Sin casi-duplicados (164) |
+|---|---|---|---|---|---|---|
+| Búsqueda por texto, como en las rondas anteriores | 9.17 | 5.59 | 20.75 | 0.00 | 13.70 | 7.93 |
+| S0: clase más frecuente del emisor | 68.81 | 93.17 | 0.00 | 97.22 | 54.79 | 63.41 |
+| S1: concepto más parecido dentro del historial del emisor | **78.44** | 99.38 | 20.75 | 98.61 | 68.49 | 71.34 |
+| S2: el adaptador que elige, con candidatas del historial | 14.68 | 10.56 | 28.30 | 5.56 | 19.18 | 14.63 |
+| S4: búsqueda por texto con el nombre del emisor | 8.26 | 5.59 | 16.98 | 0.00 | 12.33 | 6.71 |
+
+Notas para leer la tabla:
+
+- Hay 4 casos en los que el emisor tiene historial pero la clase es nueva para él.
+  Ningún sistema acierta ninguno.
+- Sin historial, S0 no tiene de dónde responder y S1 recurre a la búsqueda por texto.
+- "Casi-duplicado" es un concepto que, quitando dígitos, ya aparecía en el historial del
+  mismo emisor: la factura que se repite cada mes.
+- Las 72 emitidas son de un solo emisor, que usa la misma clase en 70 de ellas.
+
+Cobertura de candidatas: la clase correcta está en el historial del emisor en 73.85% de
+los casos y entre las cinco candidatas de S2 en 81.19%. Entre las cinco de la búsqueda
+por texto está en 13.30%.
+
+Contra los criterios fijados de antemano:
+
+- **Alto (S0 por debajo de 45%): no aplica.** S0 con partición temporal da 68.81%.
+- **Éxito, acierto total de 75% o más: se cumple con S1 (78.44%), con reservas.** Sin
+  casi-duplicados baja a 71.34%, y en facturas recibidas es 68.49%.
+- **Éxito, 40% de asignación automática con 95% de precisión: no se cumple con la regla
+  fijada.** La regla era que S0, S1 y S2 coincidieran: eso pasa en 6.88% de los casos (15
+  casos, todos correctos). La regla de que coincidan S0 y S1 cubre 70.18% de los casos
+  con 98.04% de precisión, pero se eligió después de ver los resultados y hay que
+  confirmarla con datos nuevos.
+- **S1 supera a S2: la conclusión es que el sistema útil es una memoria por emisor con
+  una búsqueda, sin modelo entrenado.** S3, el reentrenamiento, no se corrió: su
+  condición era que S2 le ganara a S1 y contar con 3,000 ejemplos reales. Hay 1,157.
+
+Por qué falló S2: el adaptador recibe cinco candidatas sin saber cuáles vienen del
+historial ni con qué frecuencia. Con un concepto como "SERVICIOS" no tiene con qué
+elegir, y responde con una clave de la lista solo en 30.73% de los casos. Es una
+limitación del diseño de S2: prueba el adaptador tal como estaba, no un modelo que
+reciba el historial de forma explícita.
+
 ## Lo que aprendimos
 
 - Con los mismos datos nuevos, el adaptador subió 19 puntos (de 39.61 a 58.45) y la
@@ -171,6 +234,8 @@ Lo que explica la caída:
 - El test realista es sintético: lo escribió un modelo de 27 mil millones de
   parámetros y trae ruido. La validación con facturas reales da un resultado muy
   distinto: 15.86% en lugar de 73.98%.
+- La ronda 3 tiene 218 casos de 74 emisores, y un solo emisor aporta 72. Con ese tamaño
+  el margen de error del 78.44% es de unos 5 puntos hacia cada lado.
 - El test real viene de pocas fuentes: 372 conceptos, la mayoría de la contabilidad de
   una sola empresa. Sirve para ver que el resultado sintético no se traslada, no para
   estimar el acierto en otra empresa.
@@ -187,11 +252,9 @@ Lo que explica la caída:
 
 ## Siguiente paso
 
-Cambiar la entrada, no el modelo: darle al sistema el emisor (su RFC, su giro y las
-claves que ya ha usado) además del concepto, y volver a medir contra el test real. La
-línea base a superar es 59.41%, la de asignar la clase más frecuente del emisor. Probar
-con diez candidatas queda en segundo plano: el problema no es cuántas candidatas se
-proponen, es que la búsqueda por texto no encuentra la clave.
-
-El diseño de esa ronda, con los criterios de éxito fijados antes de correrla, está en
-[RONDA3.md](RONDA3.md).
+1. Conseguir más volumen (la meta del diseño son 5,000 conceptos y 300 emisores) y
+   repetir la ronda 3 para confirmar el 78.44% y la regla de asignación automática.
+2. Atacar el caso sin historial, que es donde nada funciona: 53 de 218 casos, con 28.30%
+   como mejor resultado.
+3. Solo si con más datos queda un tramo que la memoria por emisor no resuelve, probar un
+   modelo que reciba el historial del emisor de forma explícita.

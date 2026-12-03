@@ -10,6 +10,10 @@ búsqueda por embeddings que no requiere entrenamiento.
 > sintético. Contra 372 conceptos de facturas reales el mejor adaptador acierta 15.86%, y
 > una regla sin modelo (la clase más frecuente del mismo emisor) acierta 59.41%. Está en
 > la sección "Validación con facturas reales" del reporte.
+>
+> **Ronda 3, mismo día.** Con el emisor como entrada, buscar el concepto más parecido en
+> el historial del mismo emisor acierta 78.44% sin entrenar nada. El adaptador entrenado
+> acierta 14.68% en ese test.
 
 ## Resultado en una tabla
 
