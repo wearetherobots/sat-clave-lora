@@ -71,6 +71,8 @@ def preparar(args):
                      "emisor_rfc": f["emisor_rfc"], "n_hist": len(h)})
     R3.mkdir(parents=True, exist_ok=True)
     write_jsonl(R3 / "s2_test.jsonl", s2); write_jsonl(R3 / "meta.jsonl", meta)
+    write_jsonl(R3 / "test_privado.jsonl", [{"concepto": f["concepto"], "emisor": f["emisor"], "regimen": f["regimen"], "gold": m["gold"],
+                                             "estrato": m["estrato"], "emitida": m["emitida"]} for f, m in zip(test, meta)])
     info = {"corte": args.corte, "conceptos_extraidos": n_total, "ingreso_egreso_no_genericos": n_ie, "en_universo_515": len(filas),
             "historial": len(hist), "emisores_historial": len(H), "posteriores_al_corte": len(post), "test": len(test),
             "emisores_test": len({m["emisor_rfc"] for m in meta})}

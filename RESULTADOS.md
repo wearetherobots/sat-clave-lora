@@ -218,6 +218,42 @@ elegir, y responde con una clave de la lista solo en 30.73% de los casos. Es una
 limitación del diseño de S2: prueba el adaptador tal como estaba, no un modelo que
 reciba el historial de forma explícita.
 
+## Ronda 3, arranque en frío: el emisor sin historial
+
+Medido el 13 de diciembre de 2026 con `scripts/ronda3_frio.py`. La pregunta: cuando un
+emisor no tiene historial, ¿ayuda decirle al sistema quién factura?
+
+Un modelo local sin entrenar recibe el catálogo completo de las 515 clases y elige. Se
+compararon dos entradas sobre los mismos casos: solo el concepto, y el concepto más el
+nombre y el régimen fiscal del emisor. Se corrió sobre los 218 casos de la ronda 3
+escondiendo el historial, y se reporta aparte el grupo de 53 casos cuyos emisores de
+verdad no tienen historial.
+
+| Modelo sin entrenar | Solo concepto (218) | Concepto y emisor (218) | Solo concepto, sin historial (53) | Concepto y emisor, sin historial (53) |
+|---|---|---|---|---|
+| qwen3.5 de 4 mil millones de parámetros | 7.34 | 12.84 | 13.21 | 16.98 |
+| qwen3.5 de 27 mil millones | 10.55 | 16.97 | 16.98 | 30.19 |
+| qwen3.5 de 122 mil millones | 22.48 | 24.31 | 32.08 | 33.96 |
+
+Como referencia, en esos 53 casos la búsqueda por texto acierta 20.75% y el adaptador
+de la ronda 2 acierta 28.30%.
+
+Lo que dice la tabla:
+
+- **El arranque en frío sigue sin resolverse.** El mejor resultado es 33.96%: uno de
+  cada tres. A nivel familia (4 dígitos) el mejor modelo acierta cerca de 40%.
+- **Saber quién factura ayuda a los modelos chicos y casi nada al grande.** Con el modelo
+  de 27 mil millones, agregar el emisor corrige 19 casos y estropea 5. Con el de 122 mil
+  millones corrige 14 y estropea 10.
+- **El tamaño del modelo pesa más que el dato del emisor.** Pasar de 27 a 122 mil
+  millones duplica el acierto con solo el concepto (de 10.55% a 22.48%).
+- **Con 53 casos, las diferencias entre 28%, 30% y 34% no son concluyentes.** Son 15, 16
+  y 18 aciertos.
+
+Consecuencia práctica: para un emisor nuevo el sistema puede sugerir, pero una persona
+tiene que confirmar. Una vez confirmada, la clave entra al historial de ese emisor, que
+es donde la memoria acierta 99.38%.
+
 ## Lo que aprendimos
 
 - Con los mismos datos nuevos, el adaptador subió 19 puntos (de 39.61 a 58.45) y la
@@ -254,7 +290,8 @@ reciba el historial de forma explícita.
 
 1. Conseguir más volumen (la meta del diseño son 5,000 conceptos y 300 emisores) y
    repetir la ronda 3 para confirmar el 78.44% y la regla de asignación automática.
-2. Atacar el caso sin historial, que es donde nada funciona: 53 de 218 casos, con 28.30%
-   como mejor resultado.
+2. Para el caso sin historial, probar con información externa del emisor (su actividad
+   económica registrada), porque el nombre y el régimen no alcanzaron: el mejor
+   resultado sin historial es 33.96%.
 3. Solo si con más datos queda un tramo que la memoria por emisor no resuelve, probar un
    modelo que reciba el historial del emisor de forma explícita.
